@@ -1,0 +1,524 @@
+﻿[
+  {
+    "source": "src/component/Pricing/BlackFridayPriceWrapper.jsx",
+    "title": "INBODY ANALYSIS - 1 Reading",
+    "currency": "Γé¼25",
+    "link": "https://clients.mindbodyonline.com/app/business/classic/ws?studioid=535079&stype=41&prodid=107797",
+    "pageTitle": null,
+    "extractedPrices": [],
+    "bodySnippet": ""
+  },
+  {
+    "source": "src/component/Pricing/BlackFridayPriceWrapper.jsx",
+    "title": "INBODY ANALYSIS - 2 Reading",
+    "currency": "Γé¼45",
+    "link": "https://clients.mindbodyonline.com/app/business/classic/ws?studioid=535079&stype=41&prodid=107864",
+    "pageTitle": null,
+    "extractedPrices": [],
+    "bodySnippet": ""
+  },
+  {
+    "source": "src/component/Pricing/BlackFridayPriceWrapper.jsx",
+    "title": "INBODY ANALYSIS - 3 Reading",
+    "currency": "Γé¼60",
+    "link": "https://clients.mindbodyonline.com/app/business/classic/ws?studioid=535079&stype=41&prodid=107865",
+    "pageTitle": null,
+    "extractedPrices": [],
+    "bodySnippet": ""
+  },
+  {
+    "source": "src/component/Pricing/BlackFridayPriceWrapper.jsx",
+    "title": "INBODY ANALYSIS - 4 Reading",
+    "currency": "Γé¼70",
+    "link": "https://clients.mindbodyonline.com/app/business/classic/ws?studioid=535079&stype=41&prodid=107866",
+    "pageTitle": null,
+    "extractedPrices": [],
+    "bodySnippet": ""
+  },
+  {
+    "source": "src/component/Pricing/BlackFridayPriceWrapper.jsx",
+    "title": "INBODY ANALYSIS - 5 Reading",
+    "currency": "Γé¼75",
+    "link": "https://clients.mindbodyonline.com/app/business/classic/ws?studioid=535079&stype=41&prodid=107867",
+    "pageTitle": null,
+    "extractedPrices": [],
+    "bodySnippet": ""
+  },
+  {
+    "source": "src/component/Pricing/BlackFridayPriceWrapper.jsx",
+    "title": "1 month",
+    "currency": "Γé¼30",
+    "link": "https://training.perpetua.ie/",
+    "pageTitle": "Perpetua Training | Online Gym Programming",
+    "extractedPrices": [
+      "Γé¼29.99",
+      "Γé¼0.99/day"
+    ],
+    "bodySnippet": "Your experience on this site will be improved by allowing cookies. Allow cookies PERPETUA TRAINING Login Start free trial Start your 7 days free trial TODAY Signup ONLINE PROGRAMS Choose any of our online gym programs to follow and be ready to work hard, have fun and get the results youΓÇÖve always wa"
+  },
+  {
+    "source": "src/component/Pricing/GiftCardWrapper.jsx",
+    "title": "Intro Offer 3 for Γé¼33",
+    "currency": "Γé¼33",
+    "link": "https://cart.mindbodyonline.com/sites/76074/cart/add_service?mbo_item_id=104433",
+    "pageTitle": "Mindbody Branded Web - Summary",
+    "extractedPrices": [
+      "Γé¼33.00"
+    ],
+    "bodySnippet": "Summary YOUR CART *STUDIO Intro* 3 Credits (10day exp) Remove Γé¼33.00 This intro offer can only be used once by new clients Next By clicking the button above, you agree to receiving SMS from Perpetua to the number on your profile with updates about your reservation. SMS Texting Terms apply. ┬⌐ 2026 MI"
+  },
+  {
+    "source": "src/component/Pricing/GiftCardWrapper.jsx",
+    "title": "3 CREDITS Studio Pack",
+    "currency": "Γé¼75",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=42&sLoc=0&giftCardID=108037",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [],
+    "bodySnippet": ""
+  },
+  {
+    "source": "src/component/Pricing/GiftCardWrapper.jsx",
+    "title": "5 CREDITS Studio Pack",
+    "currency": "Γé¼120",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=42&sLoc=0&giftCardID=108038",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼120.00",
+      "Γé¼229.00",
+      "Γé¼232.00",
+      "Γé¼75.00",
+      "Γé¼0.00"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (0 items) Gift Cards Select a gift card Select gift card 120.00 Gift Card - 5 Credits At Γé¼120.00 229.00 Gift Card - Crossfit Academy At Γé¼229.00 232.00 Gi"
+  },
+  {
+    "source": "src/component/Pricing/GiftCardWrapper.jsx",
+    "title": "10 CREDITS Studio Pack",
+    "currency": "Γé¼232",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=42&sLoc=0&giftCardID=108039",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼120.00",
+      "Γé¼229.00",
+      "Γé¼232.00",
+      "Γé¼75.00",
+      "Γé¼0.00"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (0 items) Gift Cards Select a gift card Select gift card 120.00 Gift Card - 5 Credits At Γé¼120.00 229.00 Gift Card - Crossfit Academy At Γé¼229.00 232.00 Gi"
+  },
+  {
+    "source": "src/component/Pricing/GiftCardWrapper.jsx",
+    "title": "CROSSFIT ACADEMY",
+    "currency": "Γé¼229",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=42&sLoc=0&giftCardID=108040",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼120.00",
+      "Γé¼229.00",
+      "Γé¼232.00",
+      "Γé¼75.00",
+      "Γé¼0.00"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (0 items) Gift Cards Select a gift card Select gift card 120.00 Gift Card - 5 Credits At Γé¼120.00 229.00 Gift Card - Crossfit Academy At Γé¼229.00 232.00 Gi"
+  },
+  {
+    "source": "src/component/Pricing/GiftCardWrapper.jsx",
+    "title": "GIFT CARD",
+    "currency": "Custom Amount",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=42&sLoc=0&giftCardID=106558",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (0 items)"
+  },
+  {
+    "source": "src/component/Pricing/HyroxPricingWrapper.jsx",
+    "title": "MEMBERSHIP",
+    "currency": "Γé¼229",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodId=184",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼229.00",
+      "Γé¼18.91"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (0 items) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mo"
+  },
+  {
+    "source": "src/component/Pricing/JustGymPricingWrapper.jsx",
+    "title": "JustGYM - 3 Months Contract",
+    "currency": "Γé¼109/mo",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodid=172",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼109.00",
+      "Γé¼9.00"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (0 items) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mo"
+  },
+  {
+    "source": "src/component/Pricing/JustGymPricingWrapper.jsx",
+    "title": "JustGYM - 6 Months Contract",
+    "currency": "Γé¼99/mo",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodid=171",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼99.00",
+      "Γé¼8.17"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (0 items) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mo"
+  },
+  {
+    "source": "src/component/Pricing/JustGymPricingWrapper.jsx",
+    "title": "JustGYM - Rolling",
+    "currency": "Γé¼129/mo",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodid=170",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼129.00",
+      "Γé¼10.65"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (0 items) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mo"
+  },
+  {
+    "source": "src/component/Pricing/JustGymPricingWrapper.jsx",
+    "title": "Drop in",
+    "currency": "Γé¼35/day",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=43&prodid=105435",
+    "error": "Execution context was destroyed, most likely because of a navigation."
+  },
+  {
+    "source": "src/component/Pricing/JustGymPricingWrapper.jsx",
+    "title": "JustGym + 8 Studio Credits ΓÇô 3 Months",
+    "currency": "Γé¼229/mo",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodid=174",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼229.00",
+      "Γé¼18.91"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (1 item) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mon"
+  },
+  {
+    "source": "src/component/Pricing/JustGymPricingWrapper.jsx",
+    "title": "JustGym + 8 Studio Credits ΓÇô 6 Months",
+    "currency": "Γé¼214/mo",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodid=173",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼214.00",
+      "Γé¼17.67"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (1 item) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mon"
+  },
+  {
+    "source": "src/component/Pricing/JustGymPricingWrapper.jsx",
+    "title": "JustGym + 12 Credits ΓÇô 3 Months",
+    "currency": "Γé¼294/mo",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodId=191",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼294.00",
+      "Γé¼24.27"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (1 item) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mon"
+  },
+  {
+    "source": "src/component/Pricing/JustGymPricingWrapper.jsx",
+    "title": "JustGym + 12 Credits ΓÇô 6 Months",
+    "currency": "Γé¼272/mo",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodId=192",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼272.00",
+      "Γé¼22.46"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (1 item) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mon"
+  },
+  {
+    "source": "src/component/Pricing/PricingWraper.jsx",
+    "title": "INBODY ANALYSIS - 1 Reading",
+    "currency": "Γé¼25",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=41&sTG=78&prodId=107797",
+    "error": "Execution context was destroyed, most likely because of a navigation."
+  },
+  {
+    "source": "src/component/Pricing/PricingWraper.jsx",
+    "title": "INBODY ANALYSIS - 2 Reading",
+    "currency": "Γé¼45",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=41&sTG=78&prodId=107864",
+    "error": "Execution context was destroyed, most likely because of a navigation."
+  },
+  {
+    "source": "src/component/Pricing/PricingWraper.jsx",
+    "title": "INBODY ANALYSIS - 3 Reading",
+    "currency": "Γé¼60",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=41&sTG=78&prodId=107865",
+    "error": "Execution context was destroyed, most likely because of a navigation."
+  },
+  {
+    "source": "src/component/Pricing/PricingWraper.jsx",
+    "title": "INBODY ANALYSIS - 4 Reading",
+    "currency": "Γé¼70",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=41&sTG=78&prodId=107866",
+    "error": "Execution context was destroyed, most likely because of a navigation."
+  },
+  {
+    "source": "src/component/Pricing/PricingWraper.jsx",
+    "title": "INBODY ANALYSIS - 5 Reading",
+    "currency": "Γé¼75",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=41&sTG=78&prodId=107867",
+    "error": "Execution context was destroyed, most likely because of a navigation."
+  },
+  {
+    "source": "src/component/Pricing/PricingWraper.jsx",
+    "title": "1 month",
+    "currency": "Γé¼30",
+    "link": "https://training.perpetua.ie/",
+    "pageTitle": "Perpetua Training | Online Gym Programming",
+    "extractedPrices": [
+      "Γé¼29.99",
+      "Γé¼0.99/day"
+    ],
+    "bodySnippet": "Your experience on this site will be improved by allowing cookies. Allow cookies PERPETUA TRAINING Login Start free trial Start your 7 days free trial TODAY Signup ONLINE PROGRAMS Choose any of our online gym programs to follow and be ready to work hard, have fun and get the results youΓÇÖve always wa"
+  },
+  {
+    "source": "src/component/Pricing/PricingWraper.jsx",
+    "title": "LADIES GROUP",
+    "currency": "Γé¼300",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=43&prodid=102276",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (6 items) 29/05/2026 10:43:03 in Dublin Privacy Policy ┬⌐2026 MINDBODY Inc. Perpetua - Site ID: 535079"
+  },
+  {
+    "source": "src/component/Pricing/StudioMembershipPricingWraper.jsx",
+    "title": "STUDIO 8",
+    "currency": "Γé¼182",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodId=178",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼21",
+      "Γé¼182.00",
+      "Γé¼15.03"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (6 items) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mo"
+  },
+  {
+    "source": "src/component/Pricing/StudioMembershipPricingWraper.jsx",
+    "title": "STUDIO 12",
+    "currency": "Γé¼234",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodId=179",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼21",
+      "Γé¼234.00",
+      "Γé¼19.32"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (6 items) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mo"
+  },
+  {
+    "source": "src/component/Pricing/StudioMembershipPricingWraper.jsx",
+    "title": "STUDIO 16",
+    "currency": "Γé¼292",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodId=180",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼17",
+      "Γé¼292.00",
+      "Γé¼24.11"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (6 items) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mo"
+  },
+  {
+    "source": "src/component/Pricing/StudioMembershipPricingWraper.jsx",
+    "title": "STUDIO 8",
+    "currency": "Γé¼164",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodId=167",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼20",
+      "Γé¼164.00",
+      "Γé¼13.54"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (6 items) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mo"
+  },
+  {
+    "source": "src/component/Pricing/StudioMembershipPricingWraper.jsx",
+    "title": "STUDIO 12",
+    "currency": "Γé¼218",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodId=182",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼18",
+      "Γé¼218.00",
+      "Γé¼18.00"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (6 items) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mo"
+  },
+  {
+    "source": "src/component/Pricing/StudioMembershipPricingWraper.jsx",
+    "title": "STUDIO 16",
+    "currency": "Γé¼259",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodId=183",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼21",
+      "Γé¼259.00",
+      "Γé¼21.38"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (6 items) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mo"
+  },
+  {
+    "source": "src/component/Pricing/StudioMembershipPricingWraper.jsx",
+    "title": "STUDIO 8",
+    "currency": "Γé¼151",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodId=175",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼19",
+      "Γé¼151.00",
+      "Γé¼12.47"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (6 items) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mo"
+  },
+  {
+    "source": "src/component/Pricing/StudioMembershipPricingWraper.jsx",
+    "title": "STUDIO 12",
+    "currency": "Γé¼208",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodId=176",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼17",
+      "Γé¼208.00",
+      "Γé¼17.17"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (6 items) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mo"
+  },
+  {
+    "source": "src/component/Pricing/StudioMembershipPricingWraper.jsx",
+    "title": "STUDIO 16",
+    "currency": "Γé¼242",
+    "link": "https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodId=177",
+    "pageTitle": "Perpetua",
+    "extractedPrices": [
+      "Γé¼242.00",
+      "Γé¼19.98"
+    ],
+    "bodySnippet": "Staff sign-in | Create account STUDIOS CROSSFIT HYROX INBODY MY INFO ONLINE STORE PERPETUA.IE Products Services Gift Cards Contracts Shopping Cart (6 items) Contracts Which Contract or Package would you like? Select item Hyrox Membership - 3 Month Contract JustGym - 3 Month Commitment JustGym - 6 Mo"
+  },
+  {
+    "source": "src/component/Pricing/StudioPricingWaper.jsx",
+    "title": "3 FOR Γé¼33",
+    "currency": "Γé¼33",
+    "link": "https://cart.mindbodyonline.com/sites/76074/cart/add_service?mbo_item_id=104433",
+    "pageTitle": "Mindbody Branded Web - Summary",
+    "extractedPrices": [
+      "Γé¼33.00"
+    ],
+    "bodySnippet": "Summary YOUR CART *STUDIO Intro* 3 Credits (10day exp) Remove Γé¼33.00 This intro offer can only be used once by new clients *STUDIO Intro* 3 Credits (10day exp) Remove Γé¼33.00 This intro offer can only be used once by new clients Next By clicking the button above, you agree to receiving SMS from Perpe"
+  },
+  {
+    "source": "src/component/Pricing/StudioPricingWaper.jsx",
+    "title": "1 STUDIO CREDIT",
+    "currency": "Γé¼28",
+    "link": "https://cart.mindbodyonline.com/sites/76074/cart/add_service?mbo_item_id=104430",
+    "pageTitle": "Mindbody Branded Web - Summary",
+    "extractedPrices": [
+      "Γé¼28.00",
+      "Γé¼33.00"
+    ],
+    "bodySnippet": "Summary YOUR CART 1 Studio Credit (30day expiry) Remove Γé¼28.00 *STUDIO Intro* 3 Credits (10day exp) Remove Γé¼33.00 This intro offer can only be used once by new clients *STUDIO Intro* 3 Credits (10day exp) Remove Γé¼33.00 This intro offer can only be used once by new clients Next By clicking the button"
+  },
+  {
+    "source": "src/component/Pricing/StudioPricingWaper.jsx",
+    "title": "3 STUDIO CREDITS",
+    "currency": "Γé¼81",
+    "link": "https://cart.mindbodyonline.com/sites/76074/cart/add_service?mbo_item_id=107732",
+    "pageTitle": "Mindbody Branded Web - Summary",
+    "extractedPrices": [
+      "Γé¼28.00",
+      "Γé¼33.00",
+      "Γé¼81.00"
+    ],
+    "bodySnippet": "Summary YOUR CART 1 Studio Credit (30day expiry) Remove Γé¼28.00 *STUDIO Intro* 3 Credits (10day exp) Remove Γé¼33.00 This intro offer can only be used once by new clients *STUDIO Intro* 3 Credits (10day exp) Remove Γé¼33.00 This intro offer can only be used once by new clients 3 Studio Credits (30day exp"
+  },
+  {
+    "source": "src/component/Pricing/StudioPricingWaper.jsx",
+    "title": "5 STUDIO CREDITS",
+    "currency": "Γé¼130",
+    "link": "https://cart.mindbodyonline.com/sites/76074/cart/add_service?mbo_item_id=104431",
+    "pageTitle": "Mindbody Branded Web - Summary",
+    "extractedPrices": [
+      "Γé¼28.00",
+      "Γé¼130.00",
+      "Γé¼33.00",
+      "Γé¼81.00"
+    ],
+    "bodySnippet": "Summary YOUR CART 1 Studio Credit (30day expiry) Remove Γé¼28.00 5 Studio Credits (45day expiry) Remove Γé¼130.00 *STUDIO Intro* 3 Credits (10day exp) Remove Γé¼33.00 This intro offer can only be used once by new clients *STUDIO Intro* 3 Credits (10day exp) Remove Γé¼33.00 This intro offer can only be used "
+  },
+  {
+    "source": "src/component/Pricing/StudioPricingWaper.jsx",
+    "title": "10 STUDIO CREDITS",
+    "currency": "Γé¼250",
+    "link": "https://cart.mindbodyonline.com/sites/76074/cart/add_service?mbo_item_id=104432",
+    "pageTitle": "Mindbody Branded Web - Summary",
+    "extractedPrices": [
+      "Γé¼28.00",
+      "Γé¼130.00",
+      "Γé¼250.00",
+      "Γé¼33.00",
+      "Γé¼81.00"
+    ],
+    "bodySnippet": "Summary YOUR CART 1 Studio Credit (30day expiry) Remove Γé¼28.00 5 Studio Credits (45day expiry) Remove Γé¼130.00 10 Studio Credits (3m expiry) Remove Γé¼250.00 *STUDIO Intro* 3 Credits (10day exp) Remove Γé¼33.00 This intro offer can only be used once by new clients *STUDIO Intro* 3 Credits (10day exp) Rem"
+  },
+  {
+    "source": "src/component/Pricing/StudioPricingWaper.jsx",
+    "title": "15 STUDIO CREDITS",
+    "currency": "Γé¼360",
+    "link": "https://cart.mindbodyonline.com/sites/76074/cart/add_service?mbo_item_id=107733",
+    "pageTitle": "Mindbody Branded Web - Summary",
+    "extractedPrices": [
+      "Γé¼28.00",
+      "Γé¼130.00",
+      "Γé¼250.00",
+      "Γé¼33.00",
+      "Γé¼81.00",
+      "Γé¼360.00"
+    ],
+    "bodySnippet": "Summary YOUR CART 1 Studio Credit (30day expiry) Remove Γé¼28.00 5 Studio Credits (45day expiry) Remove Γé¼130.00 10 Studio Credits (3m expiry) Remove Γé¼250.00 *STUDIO Intro* 3 Credits (10day exp) Remove Γé¼33.00 This intro offer can only be used once by new clients *STUDIO Intro* 3 Credits (10day exp) Rem"
+  },
+  {
+    "source": "src/component/Pricing/StudioPricingWaper.jsx",
+    "title": "20 STUDIO CREDITS",
+    "currency": "Γé¼440",
+    "link": "https://cart.mindbodyonline.com/sites/76074/cart/add_service?mbo_item_id=105433",
+    "pageTitle": "Mindbody Branded Web - Summary",
+    "extractedPrices": [
+      "Γé¼28.00",
+      "Γé¼130.00",
+      "Γé¼250.00",
+      "Γé¼33.00",
+      "Γé¼440.00",
+      "Γé¼81.00",
+      "Γé¼360.00"
+    ],
+    "bodySnippet": "Summary YOUR CART 1 Studio Credit (30day expiry) Remove Γé¼28.00 5 Studio Credits (45day expiry) Remove Γé¼130.00 10 Studio Credits (3m expiry) Remove Γé¼250.00 *STUDIO Intro* 3 Credits (10day exp) Remove Γé¼33.00 This intro offer can only be used once by new clients *STUDIO Intro* 3 Credits (10day exp) Rem"
+  },
+  {
+    "source": "src/component/Pricing/StudioPricingWaper.jsx",
+    "title": "30 STUDIO CREDITS",
+    "currency": "Γé¼630",
+    "link": "https://cart.mindbodyonline.com/sites/76074/cart/add_service?mbo_item_id=107734",
+    "pageTitle": "Mindbody Branded Web - Summary",
+    "extractedPrices": [
+      "Γé¼28.00",
+      "Γé¼130.00",
+      "Γé¼250.00",
+      "Γé¼33.00",
+      "Γé¼440.00",
+      "Γé¼81.00",
+      "Γé¼360.00",
+      "Γé¼630.00"
+    ],
+    "bodySnippet": "Summary YOUR CART 1 Studio Credit (30day expiry) Remove Γé¼28.00 5 Studio Credits (45day expiry) Remove Γé¼130.00 10 Studio Credits (3m expiry) Remove Γé¼250.00 *STUDIO Intro* 3 Credits (10day exp) Remove Γé¼33.00 This intro offer can only be used once by new clients *STUDIO Intro* 3 Credits (10day exp) Rem"
+  }
+]

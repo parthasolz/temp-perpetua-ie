@@ -1,0 +1,40 @@
+
+.tabSection{padding: 60px 0; background-color: #eeeef1;}
+.tabContainer{position: relative;}
+
+.tabContainer::after{content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; height: 60%; background: #d12c41; border-radius: 10px; }
+.tabContainer::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; height: 100%; background: #fff; border-radius: 10px; }
+
+.tlItem { padding: 7px 0; position: relative; }
+.tlItem::after { content: ""; width: 13px; height: 13px; background-color: #d12c414f; position: absolute; border-radius: 50%; right: -19px; top: 0; bottom: 0; margin: auto; opacity: 0;}
+.tlItem::before { content: ""; width: 7px; height: 7px; background-color: #D12C41; position: absolute; border-radius: 50%; right: -16.3px; top: 0; bottom: 0; margin: auto; opacity: 0;}
+
+.tlItem.tabActive:after, .tlItem.tabActive:before{opacity: 1;}
+
+h2.tlItem{color: #C8C4C4;}
+.tlItem.tabActive{color: #000;}
+
+.tabptext{ margin-bottom: 45px; }
+
+
+@media (max-width: 767px){
+    .css-a5mhaz.chakra-tabs__tab-panel, .css-a5mhaz.chakra-tabs__tab-panel .css-1g9eqn7 { padding: 0; }
+
+    /* h2.chakra-heading.tlItem { width: 65px; } */
+    .tlItem::after { right: -14px;}
+    .tlItem::before { right: -10.3px;}
+    .tabHeader button:last-child .tlItem::after { right: -13px;}
+    
+
+}
+
+
+@media (max-width: 400px){
+
+    h2.chakra-heading.tlItem { width: 65px; }
+    .tlItem::after { right: -13px;}
+    .tlItem::before { right: -10.3px;}
+    
+
+}
+

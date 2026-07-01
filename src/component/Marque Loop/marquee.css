@@ -1,0 +1,6 @@
+.homeMarqueePanel.marquee-container {
+    background-color: #D12C41;
+    position: fixed;
+    top: 0;
+    z-index: 111111;
+}

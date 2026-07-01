@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function (w, d, s, l) {
+      var gtmId = w.location.hostname === 'corporate.perpetua.ie' ? 'GTM-NWZ7GJN7' : 'GTM-588XFN33';
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + gtmId + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer');</script>
+  <!-- End Google Tag Manager -->
+  <meta charset="utf-8" />
+  <link rel="shortcut icon" href="%PUBLIC_URL%/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="%PUBLIC_URL%/favicon.ico" type="image/x-icon">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#000000" />
+
+  <style>
+    html,
+    body,
+    #root {
+      min-height: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: #fff;
+    }
+
+    /* Hide prerendered DOM until the app is fully ready. */
+    #root:not(:empty) {
+      visibility: hidden;
+    }
+
+    html.app-ready #root,
+    html.app-ready-fallback #root {
+      visibility: visible;
+    }
+
+    #app-loading-overlay {
+      align-items: center;
+      background: #000000;
+      bottom: 0;
+      display: flex;
+      justify-content: center;
+      left: 0;
+      position: fixed;
+      right: 0;
+      top: 0;
+      transition: opacity 180ms ease, visibility 180ms ease;
+      z-index: 9999;
+    }
+
+    html.app-ready #app-loading-overlay.is-hidden,
+    html.app-ready-fallback #app-loading-overlay.is-hidden {
+      opacity: 0;
+      pointer-events: none;
+      visibility: hidden;
+    }
+
+    #app-loading-overlay::before {
+      color: #fff;
+      content: 'Make Your Move...';
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    noscript #app-loading-overlay {
+      display: none !important;
+    }
+  </style>
+
+  <script>
+    // Reset transient runtime classes that may be present in prerendered snapshots.
+    document.documentElement.classList.remove('app-ready', 'app-ready-fallback');
+
+    // Safety net: if the app does not signal readiness, reveal content after a short timeout.
+    window.setTimeout(function () {
+      document.documentElement.classList.add('app-ready-fallback');
+      var overlay = document.getElementById('app-loading-overlay');
+      if (overlay) {
+        overlay.classList.add('is-hidden');
+      }
+    }, 8000);
+  </script>
+
+  <link rel="apple-touch-icon" href="%PUBLIC_URL%/perpetua_logo_img.jpg" />
+  <!--
+      manifest.json provides metadata used when your web app is installed on a
+      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
+    -->
+  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+  <link rel="preload" href='https://perpetuaie.b-cdn.net/fonts/BlenderProBold.woff2' crossorigin="anonymous" as="font"
+    type="font/woff2">
+  <style>
+    @font-face {
+      font-family: 'BlenderProBold';
+      src: url('https://perpetuaie.b-cdn.net/fonts/BlenderProBold.eot');
+      src: url('https://perpetuaie.b-cdn.net/fonts/BlenderProBold.eot') format('embedded-opentype'),
+        url('https://perpetuaie.b-cdn.net/fonts/BlenderProBold.woff2') format('woff2'),
+        url('https://perpetuaie.b-cdn.net/fonts/BlenderProBold.woff') format('woff'),
+        url('https://perpetuaie.b-cdn.net/fonts/BlenderProBold.ttf') format('truetype'),
+        url('https://perpetuaie.b-cdn.net/fonts/BlenderProBold.svg#BlenderProBold') format('svg');
+      font-display: swap;
+    }
+  </style>
+
+  <link rel="stylesheet" href="https://perpetuaie.b-cdn.net/css/animate.min.css" media="print"
+    onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthClub",
+    "name": "Perpetua Fitness",
+    "url": "https://perpetua.ie",
+    "image": "https://perpetuaie.b-cdn.net/images/perpetua_fitness_logo.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dublin",
+      "addressCountry": "IE"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "31896"
+    }
+  }
+  </script>
+
+</head>
+
+<body>
+  <noscript>
+    <style>
+      #root {
+        visibility: visible !important;
+      }
+    </style>
+  </noscript>
+  <noscript>You need to enable JavaScript to run this app</noscript>
+  <!-- Google Tag Manager (noscript) -->
+  <script>
+    (function (w, d) {
+      var gtmId = w.location.hostname === 'corporate.perpetua.ie' ? 'GTM-NWZ7GJN7' : 'GTM-588XFN33';
+      var noscript = d.createElement('noscript');
+      noscript.innerHTML = '<iframe src="https://www.googletagmanager.com/ns.html?id=' + gtmId + '" height="0" width="0" style="display:none;visibility:hidden"></iframe>';
+      d.body.insertBefore(noscript, d.body.firstChild);
+    })(window, document);
+  </script>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <div id="app-loading-overlay" aria-hidden="true"></div>
+
+  <div id="root"></div>
+
+
+  <noscript>
+    <img height="1" width="1" style="display:none;" alt=""
+      src="https://px.ads.linkedin.com/collect/?pid=5649572&fmt=gif" />
+  </noscript>
+  <!-- End of LinkedIn Insight Tag -->
+  <script>    
+    var s = document.createElement('script');
+    s.setAttribute('src', "%PUBLIC_URL%/js/jquery-3.4.1.min.js");
+    document.body.appendChild(s);
+  </script>
+
+</body>
+
+</html>

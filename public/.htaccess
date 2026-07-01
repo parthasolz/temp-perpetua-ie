@@ -1,0 +1,447 @@
+<IfModule mod_rewrite.c>
+	Options -MultiViews -Indexes
+	DirectorySlash Off
+	RewriteEngine On
+	RewriteCond %{HTTP_HOST} ^(www\.)?perpetua\.ie$ [NC]
+	RewriteRule ^sitemap\.xml$ /sitemap-main.xml [L]
+	RewriteCond %{HTTP_HOST} ^(www\.)?corporate\.perpetua\.ie$ [NC]
+	RewriteRule ^sitemap\.xml$ /sitemap-corporate.xml [L]
+	Redirect 301 /corporate-wellness https://corporate.perpetua.ie/
+	Redirect 301 /rumble /rumble-boxing
+	Redirect 301 /crossfit /crossfit-dublin
+	Redirect 301 /justgym /luxury-gym-dublin-city-centre
+	Redirect 301 /personal-training /personal-training-dublin
+	Redirect 301 /nutrition /nutrition-coaching-dublin
+	Redirect 301 /ladiesgroup /ladies-gym-dublin
+	Redirect 301 /prepostnatal /pregnancy-exercise-dublin
+	Redirect 301 /hyrox /hyrox-dublin
+	Redirect 301 /online-programing /online-gym-programming
+	Redirect 301 /corporate /corporate-wellness
+	Redirect 301 /private-hire /private-gym-hire-dublin
+	Redirect 301 /blogs/how-to-warmup /
+	Redirect 301 /blogs/iron-vitamin-c /
+	Redirect 301 /blogs/speed-workout /
+	Redirect 301 /blogs/what-is-health /
+	Redirect 301 /ladies-gym-dublin/https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=43&prodid=102276 /
+	Redirect 301 /online-gym-programming/https://training.perpetua.ie/ /
+	Redirect 301 /studios /fitness-classes-dublin
+	Redirect 301 /golf /golf-fitness-training-dublin
+	Redirect 301 /blog/what-is-hyrox-and-why-is-it-becoming-so-popular /blog/what-is-hyrox
+	Redirect 301 /blog/why-we-rhythm-ride /blog/benefits-of-spin-classes
+	Redirect 301 /rhythmride /spin-class-dublin
+	Redirect 301 /ride45 /spin-studio-dublin
+	Redirect 301 /rumble-boxing /boxing-class-dublin
+	Redirect 301 /treadandshred /tread-and-shred
+	Redirect 301 /perpetuatestimonials /perpetua-testimonials
+	Redirect 301 /treadandshred-first-timers /tread-and-shred-first-timers
+	Redirect 301 /crossfit-dublin/dropin /crossfit-dublin/drop-in
+	Redirect 301 /hyrox-simulation /hyrox-simulation-dublin
+	Redirect 301 /brat-summer /brat-summer-spin-class-dublin
+	Redirect 301 /brat-summer-spin-class-dublin /brat-themed-spin-class-dublin
+	Redirect 301 /ladies-gym-dublin /
+	Redirect 301 /golf-fitness-training-dublin /
+	Redirect 301 /inbody /inbody-scan-dublin
+	Redirect 301 /membership /pricing
+	Redirect 301 /semi-private-personal-training /small-group-personal-training-dublin
+
+	Redirect 301 /memberships//1000 /
+	Redirect 301 /trainers/denise/ /
+	Redirect 301 /our-team/home.html /
+	Redirect 301 /what-we-offer/start-crossfit/crossfit-class-timetables/ /
+	Redirect 301 /blog/do-i-have-shin-splits/home.html /
+	Redirect 301 /blog/how-to-warmup/home.html /
+	Redirect 301 /what-we-offer/sweat/rumble-timetable/ /
+	Redirect 301 /home_slider/slider2/home.html /
+	Redirect 301 /trainers/patrick-roulston /
+	Redirect 301 /trainers/grainne/ /
+	Redirect 301 /trainers/jessica /
+	Redirect 301 /trainers/aoife /
+	Redirect 301 /what-we-offer/start-crossfit/crossfit-class-timetables/home.html /
+	Redirect 301 /home_boxes/personal-training/home.html /
+	Redirect 301 /testimonials/melissa-wells/home.html /
+	Redirect 301 /teams/tiago-martins/home.html /
+	Redirect 301 /trainers/craig-lawless/ /
+	Redirect 301 /what-we-offer/hyrox/ /
+	Redirect 301 /teams/chris/home.html /
+	Redirect 301 /timetable/home.html /
+	Redirect 301 /teams/padraig/ /
+	Redirect 301 /trainers/charmaine /
+	Redirect 301 /teams/larry/ /
+	Redirect 301 /cancellation-page/home.html /
+	Redirect 301 /class-timetables/home.html /
+	Redirect 301 /gift-card/home.html /
+	Redirect 301 /hometest/home.html /
+	Redirect 301 /lennox/ /
+	Redirect 301 /membershipbk/ /
+	Redirect 301 /home_slider/slider5/home.html /
+	Redirect 301 /james/home.html /
+	Redirect 301 /categories/sweat/ /
+	Redirect 301 /what-we-offer/personal-training/home.html /
+	Redirect 301 /trainers/patrick-roulston/ /
+	Redirect 301 /home_slider/slider3/home.html /
+	Redirect 301 /trainers/lorraine /
+	Redirect 301 /teams/patrick/home.html /
+	Redirect 301 /what-we-offer/ride/ /
+	Redirect 301 /teams/lorraine-loz/ /
+	Redirect 301 /contact/home.html /
+	Redirect 301 /what-our-members-say/home.html /
+	Redirect 301 /trainers/aoife/ /
+	Redirect 301 /onlinehub/member-portal/virtual-pt/home.html /
+	Redirect 301 /lorraine-2/home.html /
+	Redirect 301 /trainers/zane /
+	Redirect 301 /trainers/niamh /
+	Redirect 301 /black-friday/home.html /
+	Redirect 301 /teams/tiago-martins/ /
+	Redirect 301 /trainers/jessica/ /
+	Redirect 301 /trainers/tadhg//1000 /
+	Redirect 301 /blog/minding-your-mental-health/home.html /
+	Redirect 301 /blog/importance-of-recovery/home.html /
+	Redirect 301 /what-we-offer/ride/ride-class-timetables/home.html /
+	Redirect 301 /blog/mobility-movement/home.html /
+	Redirect 301 /trainers-category/personal-training/ /
+	Redirect 301 /blog/plant-based-milks/home.html /
+	Redirect 301 /trainers-category/crossfit//1000 /
+	Redirect 301 /teams/larry/home.html /
+	Redirect 301 /blog/staying-motivated/home.html /
+	Redirect 301 /trainers/tertius/ /
+	Redirect 301 /trainers/eoghan/ /
+	Redirect 301 /trainers/grainne /
+	Redirect 301 /trainers/tiago /
+	Redirect 301 /trainers/tiago/ /
+	Redirect 301 /trainers/chris /
+	Redirect 301 /trainers/chris/ /
+	Redirect 301 /endless-summer-offer/home.html /
+	Redirect 301 /pay-as-you-go-old/ /
+	Redirect 301 /location/home.html /
+	Redirect 301 /testing/home.html /
+	Redirect 301 /teams/yasmin/ /
+	Redirect 301 /trainers-category/ride /
+	Redirect 301 /meet-the-team/home.html /
+	Redirect 301 /my-account/ /
+	Redirect 301 /tc/home.html /
+	Redirect 301 /blogs/ /
+	Redirect 301 /community/home.html /
+	Redirect 301 /passion/home.html /
+	Redirect 301 /james-2/home.html /
+	Redirect 301 /trainers/kate/ /
+	Redirect 301 /site_settings/site-settings/home.html /
+	Redirect 301 /trainers/sonia/ /
+	Redirect 301 /blog/how-fast-should-i-be-running/home.html /
+	Redirect 301 /what-we-offer/sweat/ /
+	Redirect 301 /payment-onlinehub/home.html /
+	Redirect 301 /home.html /
+	Redirect 301 /pay-as-you-go/ /
+	Redirect 301 /testimonials/melissa-wells/ /
+	Redirect 301 /home_boxes/personal-training/ /
+	Redirect 301 /testimonials/kelly-reed/home.html /
+	Redirect 301 /trainers/padraig/ /
+	Redirect 301 /what-we-offer/home.html /
+	Redirect 301 /my-account/home.html /
+	Redirect 301 /blogs/home.html /
+	Redirect 301 //social_link/facebook/home.html /
+	Redirect 301 /patrick/home.html /
+	Redirect 301 /what-we-offer/ride/ride-class-timetables/ /
+	Redirect 301 /ride/ride-class-timetables/ /
+	Redirect 301 /what-we-offer/health-bar/home.html /
+	Redirect 301 /trainers/lorraine/ /
+	Redirect 301 /trainers-category/sweat /
+	Redirect 301 /categories/crossfit/home.html /
+	Redirect 301 /trainers/sonia /
+	Redirect 301 /jessica/home.html /
+	Redirect 301 /what-we-offer/sweat/sweat-class-timetables/ /
+	Redirect 301 /categories/sweat/home.html /
+	Redirect 301 /author/perpetua/home.html /
+	Redirect 301 /trainers/eoghan /
+	Redirect 301 /tadgh2/home.html /
+	Redirect 301 /craig/home.html /
+	Redirect 301 /lorraine-2/ /
+	Redirect 301 /craig/ /
+	Redirect 301 /author/los/home.html /
+	Redirect 301 /test/home.html /
+	Redirect 301 /trainers/karina /
+	Redirect 301 /pay-as-you-go-old/home.html /
+	Redirect 301 /tadhg/home.html /
+	Redirect 301 /trainers/padraig /
+	Redirect 301 /class-timetables/ /
+	Redirect 301 /contact/ /
+	Redirect 301 /categories/ride/ /
+	Redirect 301 /blogs/exercise-and-your-period /
+	Redirect 301 /craig /
+	Redirect 301 /what-we-offer/online-programs /
+	Redirect 301 /justgym/online-programing /
+	Redirect 301 /luxury-gym-dublin-city-centre/online-programing /
+	Redirect 301 /sweat /
+	Redirect 301 /blogs//1000 /
+	Redirect 301 /onlinehub/member-portal /
+	Redirect 301 /online-hub-category/personal-programming /
+	Redirect 301 /payment-onlinehub /
+	Redirect 301 /new-nutrition-coaching /
+	Redirect 301 /merry-fitmas /
+	Redirect 301 /test /
+	Redirect 301 /25-justgym-memberships /
+	Redirect 301 /Sport/onlinebooking /
+	Redirect 301 /slider/justgym /
+	Redirect 301 /ride-class-timetables /
+	Redirect 301 /what-we-offer/perpetua-anywhere /
+	Redirect 301 /what-we-offer-old-2/sweat /
+	Redirect 301 /test-2 /
+	Redirect 301 /tadhg /
+	Redirect 301 /what-we-offer/sweat/sweat-class-timetables /
+	Redirect 301 /what-we-offer/personal-training//1000 /
+	Redirect 301 /blogs/weekly-grocery-list-week-2 /
+	Redirect 301 /testimonials/susannah-frieze-2 /
+	Redirect 301 /pay-as-you-go-gym /
+	Redirect 301 /option_settings/site-setups /
+	Redirect 301 /blogs/plant-based-milks /
+	Redirect 301 /testimonials/kelly-reed /
+	Redirect 301 /location/grove-island /
+	Redirect 301 /slider/studio-classes /
+	Redirect 301 /slider/windmill-lane /
+	Redirect 301 /home_boxes/crossfit /
+	Redirect 301 /windmill//1000 /
+	Redirect 301 /work-for-perpeuta /
+	Redirect 301 /covid-19-updates /
+	Redirect 301 /what-we-offer/rumble /
+	Redirect 301 /author/los /
+	Redirect 301 /here /
+	Redirect 301 /categories/ride /
+	Redirect 301 /teams/chris /
+	Redirect 301 /class-descriptions /
+	Redirect 301 /pre-post-natal /
+	Redirect 301 /our-team-2 /
+	Redirect 301 /patrick2 /
+	Redirect 301 /wellness /
+	Redirect 301 /passion /
+	Redirect 301 /james /
+	Redirect 301 /2-wml /
+	Redirect 301 /reopening /
+	Redirect 301 /website/contact /
+	Redirect 301 /reopening-2 /
+	Redirect 301 /patrick /
+	Redirect 301 /weekly-grocery-list-week-1 /
+	Redirect 301 /slider/sweat /
+	Redirect 301 /lennox//1000 /
+	Redirect 301 /blogs/staying-motivated /
+	Redirect 301 /perpetua_new/what-we-offer/personal-training /
+	Redirect 301 /slider/offerings /
+	Redirect 301 /categories/sweat /
+	Redirect 301 /what-we-offer/ride//1000 /
+	Redirect 301 /for-students/student-life/sport/cc/fitness-sports-facilities/memberships /
+	Redirect 301 /what-we-offer/start-crossfit/crossfit-class-timetables /
+	Redirect 301 /what-we-offer/justgym//1000 /
+	Redirect 301 /blogs/do-i-have-shin-splits /
+	Redirect 301 /home_boxes/health-bar /
+	Redirect 301 /email-subscribe /
+	Redirect 301 /voucher /
+	Redirect 301 /pay-as-you-go /
+	Redirect 301 /slider/perpetua-anywhere /
+	Redirect 301 /cancellation-page /
+	Redirect 301 /what-we-offer/crossfit-2 /
+	Redirect 301 /location/drogheda /
+	Redirect 301 /feedback /
+	Redirect 301 /slider/level-up /
+	Redirect 301 /hometest /
+	Redirect 301 /home_boxes/treatment-rooms /
+	Redirect 301 /blogs/minding-your-mental-health /
+	Redirect 301 /go-unbroken /
+	Redirect 301 /our-team//1000 /
+	Redirect 301 /slider/ride /
+	Redirect 301 /residential/sports-and-leisure/sports-and-fitness-centres/ballymun-sports-fitness-centre /
+	Redirect 301 /what-we-offer/start-crossfit//1000 /
+	Redirect 301 /blogs/6-things-fitness-has-taught-me-about-life /
+	Redirect 301 /https:/clients.mindbodyonline.com/classic/ws?studioid=535079&stype=43&prodid=102276 /
+	Redirect 301 /ladies-gym-dublin/https://clients.mindbodyonline.com/classic/ws?studioid=535079&stype=43&prodid=102276 /
+	Redirect 301 /what-we-offer/justgym /
+	Redirect 301 /residential/sports-and-leisure/sports-and-fitness-centres /
+	Redirect 301 /what-we-offer/pre-post-natal /
+	Redirect 301 /gyms-dublin/dun-laoghaire /
+	Redirect 301 /blogs/mobility-movement /
+	Redirect 301 /luxury-gym-dublin-city-centre/online-gym-programming /
+	Redirect 301 /perpetua_new/what-we-offer/start-crossfit /
+	Redirect 301 /what-we-offer/rumble-first-timers//1000 /
+	Redirect 301 /what-we-offer/sweat /
+	Redirect 301 /what-we-offer/hyrox//1000 /
+	Redirect 301 /what-we-offer-old-2/health-bar /	
+	Redirect 301 /crossfit-membership-old /
+	Redirect 301 /slider/crossfit/ /
+	Redirect 301 /slider/safety-firstsweat-second /
+	Redirect 301 /exclusive-on-screen-offer /
+	Redirect 301 /teams/eoghan /
+	Redirect 301 /hello-world /
+	Redirect 301 /online-corporate-fitness /
+	Redirect 301 /workout-websites /
+	Redirect 301 /slider /
+	Redirect 301 /personal-training-old /
+	Redirect 301 /contact /
+	Redirect 301 /comeback-2021 /
+	Redirect 301 /what-we-offer /
+	Redirect 301 /gyms-dublin /
+	Redirect 301 /onlinehub-test-catg /
+	Redirect 301 /match /
+	Redirect 301 /lorraine-2 /
+	Redirect 301 /gift-card /
+	Redirect 301 /jessica /
+	Redirect 301 /blogs/how-fast-should-i-be-running /
+	Redirect 301 /what-we-offer-old/justgym /
+	Redirect 301 /ride-new /
+	Redirect 301 /home_boxes/personal-training /
+	Redirect 301 /what-we-offer/corporate /
+	Redirect 301 /social_link/instagram /
+	Redirect 301 /middleslider/slider7 /
+	Redirect 301 /slider/crossfit /
+	Redirect 301 /2018/12 /
+	Redirect 301 /personal-training-services/12-week-muscle-building /
+	Redirect 301 /blogs/importance-of-recovery /
+	Redirect 301 /categories/crossfit /
+	Redirect 301 /author/perpetua /
+	Redirect 301 /teams/padraig /
+	Redirect 301 /perpetua_new/what-we-offer/sweat /
+	Redirect 301 /slider/lennox-street//1000 /
+	Redirect 301 /what-we-offer/nutrition /
+	Redirect 301 /membership-interest /
+	Redirect 301 /lorraine /
+	Redirect 301 /daniel /
+	Redirect 301 /test6 /
+	Redirect 301 /results /
+	Redirect 301 /new-corporate /
+	Redirect 301 /my-account /
+	Redirect 301 /gym /
+	Redirect 301 /larry /
+	Redirect 301 /perpetua_new/what-we-offer/ride /
+	Redirect 301 /blogs/listen-to-your-body /
+	Redirect 301 /teams/patrick /
+	Redirect 301 /online-programs /
+	Redirect 301 /highrox /
+	Redirect 301 /select-location /
+	Redirect 301 /online-hub /
+	Redirect 301 /what-we-offer/sweat/rumble-timetable /
+	Redirect 301 /what-we-offer/outdoor /
+	Redirect 301 /slider/lennox-opening-offers /
+	Redirect 301 /what-we-offer/start-crossfit /
+	Redirect 301 /clients.mindbodyonline.com/classic/ws?studioid=535079&stype=40&prodId=183 /
+	Redirect 301 /front-of-house-lead /
+	Redirect 301 /lennox-street%3Futm_source%3DGoogle%2BMy%2BBusiness%26utm_medium%3DOrganic%26utm_campaign%3DGMB /
+	Redirect 301 /shop https://shop.perpetua.ie
+	
+	RewriteBase /
+	RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
+	RewriteRule ^(.*)$ https://%1/$1 [R=301,L]	
+	
+	# Handle /pricing/ with trailing slash - redirect to /pricing
+	RewriteRule ^pricing/$ /pricing [R=301,L]
+
+	# Handle /pricing without trailing slash - serve the pre-rendered index.html
+	RewriteRule ^pricing$ /pricing/index.html [L]
+
+	# Handle /blog/ with trailing slash - redirect to /blog
+	RewriteRule ^blog/$ /blog [R=301,L]
+	
+	# Handle /blog without trailing slash - serve index.html for React Router
+	RewriteRule ^blog$ /index.html [L]
+	
+	# For blog posts: if /blog/slug or /blog/slug/ and index.html exists, serve it
+	RewriteCond %{REQUEST_URI} ^/blog/[^/]+/?$
+	RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}/index.html -f [OR]
+	RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}index.html -f
+	RewriteRule ^blog/([^/]+)/?$ /blog/$1/index.html [L]
+
+	# Serve prerendered route directories without trailing slash (e.g., /team)
+	RewriteCond %{REQUEST_FILENAME} -d
+	RewriteCond %{REQUEST_URI} !/$
+	RewriteCond %{REQUEST_FILENAME}/index.html -f
+	RewriteRule ^(.+)$ /$1/index.html [L]
+
+	# Existing directories without index.html should still load the SPA shell.
+	# This prevents 403 Forbidden on routes like /team-tread-and-shred.
+	RewriteCond %{REQUEST_FILENAME} -d
+	RewriteCond %{REQUEST_FILENAME}/index.html !-f
+	RewriteRule ^ index.html [QSA,L]
+	
+	# For all other routes that don't exist, serve root index.html (React SPA)
+	RewriteCond %{REQUEST_FILENAME} !-f
+	RewriteCond %{REQUEST_FILENAME} !-d
+	RewriteRule ^ index.html [QSA,L]	
+
+	# Redirect double slash to single slash
+	RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s(//+)(.*)\sHTTP/
+	RewriteRule ^ %2 [R=301,L]
+
+</IfModule>
+
+# Return 410 Gone for a specific URL
+<IfModule mod_alias.c>
+    Redirect 410 /blog/ciaras-sundried-tomato-pesto-pasta
+	Redirect 410 /wp-content/plugins/wp-stats-manager/languages/wp-stats-manager-de_DE_formal.po
+	Redirect 410 /wp-content/plugins/wp-stats-manager/languages/wp-stats-manager-ru_RU.mo
+	Redirect 410 /wp-content/plugins/wp-stats-manager/languages
+	Redirect 410 /wp-content/plugins/wp-stats-manager/languages/wp-stats-manager-fr_FR.po
+	Redirect 410 /wp-content/plugins/wp-stats-manager/readme.txt
+	Redirect 410 /wp-content/plugins/wp-stats-manager/log.txt
+	Redirect 410 /wp-content/plugins/wp-stats-manager/includes/wsm_functions.php
+	Redirect 410 /pochemu-imenno-v-kazino-v-mobilnaia-versiia-kazino-lev-internete-neskolko-pervonachalnyi-vznos
+	Redirect 410 /wp-content/plugins/wp-stats-manager/languages/wp-stats-manager-ru_RU.po
+	Redirect 410 /wp-content/plugins/wp-stats-manager/includes/wsm_init.php
+	Redirect 410 /onlain-kazino-poker-onlain-besplatno-early-on-data
+	Redirect 410 /wp-content/plugins/wp-stats-manager/images
+	Redirect 410 /wp-content/plugins/wp-stats-manager/js
+	Redirect 410 /v-seti-igornye-doma-kotorye-pozvoliaiut-kniga-ra-igrat-besplatno-i-bez-registratsii-igrat-besplatno-i-initsiirovat-meniu-bez-istorii
+	Redirect 410 /a-down-payment-betting-house-the-us-ᐈ-perfect-no-put-online-casino-2022
+	Redirect 410 /jak-grac-z-kasyna-polskie-online-rosyjskiego-zakladu-hazardowego
+	Redirect 410 /term-papers-on-the-market-2
+	Redirect 410 /onlain-igrovye-vulkan-deluxe-avtomaty-besplatno
+	Redirect 410 /poisk-luchshikh-kodov-vaucherov-avtomat-garage-dlia-igornykh-zavedenii-onlain
+	Redirect 410 /plagiarism-checker-to-ensure-one-hundred-pc-uniqueness-of-your-tutorial-papers
+	Redirect 410 /wp-content/plugins/wp-stats-manager/languages/wp-stats-manager-fr_FR.mo
+	Redirect 410 /wp-content/plugins/wp-stats-manager/images/distance
+	Redirect 410 /wp-content/plugins/wp-stats-manager/includes/wsm_db.php
+	Redirect 410 /wp-content/plugins/wp-stats-manager
+	Redirect 410 /wp-content/plugins/wp-stats-manager/css
+	Redirect 410 /wp-content/plugins/wp-stats-manager/languages/wp-stats-manager.pot
+	Redirect 410 /wp-content/plugins/wp-stats-manager/includes
+	Redirect 410 /wp-content/plugins/wp-stats-manager/includes/wsm_shortcodeTable.php
+	Redirect 410 /wp-content/plugins/wp-stats-manager/js/custom_admin.js.bak
+	Redirect 410 /wp-content/themes/perpetua/images/best-gym-in-world.pdf
+	Redirect 410 /wp-content/plugins/wp-stats-manager/notifications.php
+	Redirect 410 /wp-content/plugins
+	Redirect 410 /wp-content/plugins/wp-stats-manager/languages/wp-stats-manager-de_DE_formal.mo
+	Redirect 410 /wp-content/plugins/wp-stats-manager/includes/wsm_modal.php
+	Redirect 410 /wp-content/plugins/wp-stats-manager/error_activation.txt
+	Redirect 410 /wp-content/plugins/wp-stats-manager/wp-stats-manager.php
+	Redirect 410 /wp-content/plugins/wp-stats-manager/installation.txt
+	Redirect 410 /kak-zarabotat-realnye-mega-jack-igri-dengi-v-elektronnom-kazino
+	Redirect 410 /luchshii-sposob-poluchit-igrovye-avtomaty-vulkan-24-igrat-besplatno-realnye-dengi-v-internet-kazino
+	Redirect 410 /essaypro-review-is-essaypro-really-worth-your-money
+	Redirect 410 /internet-kazino-v-internete-vulkan-777-zerkalo-dopolnitelno-prosto-bez-pervonachalnogo-vznosa
+	Redirect 410 /my-knowledge-working-with-allstates-travel-good-system-to-save-funds-on-automobile-insurance
+	Redirect 410 /chto-takoe-internet-kreizi-manki-onlain-besplatno-avtomaty-kazino-v-internete
+	Redirect 410 /mozhete-li-vy-ugadat-v-vulcan-royal-internete-i-poluchit-realnye-dengi
+	Redirect 410 /ultimate-information-to-write-a-story-essay-with-examples
+	Redirect 410 /essay-reviews-two-books-on-london-and-auschwitz
+	Redirect 410 /impacts-of-nursing-outline-analysis-paper
+	Redirect 410 /how-to-write-an-outline-in-apa-format
+	Redirect 410 /write-my-essay-for-me-cheap
+	Redirect 410 /casinoland-look-at-2021
+	Redirect 410 /homelessness-analysis-paper
+	Redirect 410 /writing-term-papers-3-pointers-to-help-you-write-a-winning-term-paper
+	Redirect 410 /three-popular-custom-writing-services
+	Redirect 410 /how-to-find-the-best-essay-writing-websites-reviews
+	Redirect 410 /custom-term-papers
+	Redirect 410 /blogs/sundried-tomato-pesto
+	Redirect 410 /50-catchy-hook-examples-for-a-compelling-reading-experience
+	Redirect 410 /pay-somebody-to-write-my-research-paper-for-me-professionally
+	Redirect 410 /blog/sundried-tomato-pesto/home.html
+	Redirect 410 /teams/albert/#!
+	Redirect 410 /mark2/#!
+	Redirect 410 /teams/mark/home.html
+	Redirect 410 /mark2/home.html
+	Redirect 410 /testimonials/timothy-michael-blevins/#!
+	Redirect 410 /trainers/tertius
+	Redirect 410 /blog/marks-fave-podcasts/home.html
+	Redirect 410 /how-to-write-my-research-paper-progressive-delivery
+	Redirect 410 /essay-writing-programs-are-available-online
+	Redirect 410 /testimonials/timothy-michael-blevins
+	Redirect 410 /mark
+	Redirect 410 /teams/mark/#!
+	Redirect 410 /blogs/favourite-books
+
+</IfModule>

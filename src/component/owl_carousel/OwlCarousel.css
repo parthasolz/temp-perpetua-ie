@@ -1,0 +1,167 @@
+
+
+.owl-carousel .owl-item img{opacity: .6; transform: scale(1, 0.9);transition: all .3s; }
+
+.owl-carousel .owl-item.center img {opacity: .6; transform: scale(1); opacity: 1;}
+
+.sl_section{width: 100%; overflow: hidden;}
+.type_of_classes_corportae .owl-carousel .owl-item img{opacity: 1;}
+
+
+/* .OwlCarouselAni-container .owl-item.active.center .slider-img{    
+    filter: blur(0);   
+    transform: scale(1.15); 
+    transition: all .5s; 
+    
+} 
+ */
+/* corporate page */
+
+.sl_container.corporate_carousel{
+    position: relative;
+}
+.sl_container.corporate_carousel .owl-nav .owl-next{
+    color: #fff;
+    background: #d12c41;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 30px;
+    position: absolute;
+    right: 15px;
+    top: 0;
+    bottom: 0;
+    margin: auto 0;
+}
+.sl_container.corporate_carousel .owl-nav .owl-prev{
+    color: #fff;
+    background: #d12c41;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 30px;
+    position: absolute;
+    left: 15px;
+    top: 0;
+    bottom: 0;
+    margin: auto 0;
+}
+
+/* .sl_container.corporate_carousel .owl-nav{
+    position: absolute;
+    left: 15px;
+    right: 15px;
+    top: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+} */
+/* .sl_container.corporate_carousel .owl-nav .owl-prev,
+.sl_container.corporate_carousel .owl-nav .owl-next{
+    color: #fff;
+    background: #d12c41;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 30px;
+} */
+.sl_container.corporate_carousel .owl-nav .owl-next{
+    color: #fff;
+    background: #d12c41;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 30px;
+    position: absolute;
+    right: 15px;
+    top: 45.6%;
+    bottom: 0;
+    margin: 0;
+}
+.sl_container.corporate_carousel .owl-nav .owl-prev{
+    color: #fff;
+    background: #d12c41;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 30px;
+    position: absolute;
+    left: 15px;
+    top: 45.6%;
+    bottom: 0;
+    margin: 0;
+}
+
+.type_of_classes_corportae .sl_container.corporate_carousel .owl-nav .owl-next{
+    color: #fff;
+    background: #d12c41;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 30px;
+    position: absolute;
+    right: 15px;
+    top: 210px;
+    bottom: 0;
+    margin: 0;
+}
+.type_of_classes_corportae .sl_container.corporate_carousel .owl-nav .owl-prev{
+    color: #fff;
+    background: #d12c41;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 30px;
+    position: absolute;
+    left: 15px;
+    top: 210px;
+    bottom: 0;
+    margin: 0;
+}
+
+.sl_container.testimonials_carousel .owl-nav{position: absolute; right: 60px; bottom: 20px; display: flex; gap: 15px;}
+
+.sl_container.testimonials_carousel .owl-nav button {
+  width: 35px;
+  height: 35px;
+  border-radius: 50% !important;
+  background: transparent !important;
+  color: #fff !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+  border: 1px solid #787878 !important;
+}
+
+.sl_container.testimonials_carousel .owl-nav button:hover {
+  background: #fff !important;
+  color: #d12c41 !important;
+}
+
+.sl_container.testimonials_carousel .owl-nav i {
+  font-size: 14px; margin-top: 3px;
+}

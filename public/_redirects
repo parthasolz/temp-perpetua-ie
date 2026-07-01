@@ -1,0 +1,18 @@
+
+/corporate-wellness https://corporate.perpetua.ie/ 301! Host=perpetua.ie
+/corporate-fitness-classes https://corporate.perpetua.ie/corporate-fitness-classes 301! Host=perpetua.ie
+/corporate-gym-memberships https://corporate.perpetua.ie/corporate-gym-memberships 301! Host=perpetua.ie
+/corporate-wellness-app https://corporate.perpetua.ie/corporate-wellness-app 301! Host=perpetua.ie
+/corporate-wellness-events https://corporate.perpetua.ie/corporate-wellness-events 301! Host=perpetua.ie
+/corporate-gym-management https://corporate.perpetua.ie/corporate-gym-management 301! Host=perpetua.ie
+
+/corporate-wellness https://corporate.perpetua.ie/ 301! Host=www.perpetua.ie
+/corporate-fitness-classes https://corporate.perpetua.ie/corporate-fitness-classes 301! Host=www.perpetua.ie
+/corporate-gym-memberships https://corporate.perpetua.ie/corporate-gym-memberships 301! Host=www.perpetua.ie
+/corporate-wellness-app https://corporate.perpetua.ie/corporate-wellness-app 301! Host=www.perpetua.ie
+/corporate-wellness-events https://corporate.perpetua.ie/corporate-wellness-events 301! Host=www.perpetua.ie
+/corporate-gym-management https://corporate.perpetua.ie/corporate-gym-management 301! Host=www.perpetua.ie
+
+/team /team/index.html 200
+/* /index.html 200
+
